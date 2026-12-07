@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join Now | Gym Training</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+  <section class="left-section">
+    <h2 class="gym-motto">Better Body <span>Better Life</span></h2>
+    <p class="tagline">Push your limits every single day and transform your lifestyle.</p>
+  </section>
+
+  <section class="right-section">
+    <main class="login-card">
+
+      <header class="card-top">
+        <span class="tag">YOUR JOURNEY STARTS HERE</span>
+        <h1>Welcome, Athlete</h1>
+        <p class="subtitle">Create your account to track your progress and manage your plan.</p>
+      </header>
+
+      <form method="GET" action="index.html" autocomplete="off">
+        <div class="two-cols">
+          <div class="input-item">
+            <label for="fullname">Full Name</label>
+            <input id="fullname" name="fullname" type="text" placeholder="e.g. daneela alnasrallah" autocomplete="off"
+              required>
+          </div>
+          <div class="input-item">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="off" required>
+          </div>
+        </div>
+
+        <div class="input-item">
+          <label for="pass">Password</label>
+          <input id="pass" name="pass" type="password" minlength="8" placeholder="At least 8 characters"
+            autocomplete="new-password" required>
+        </div>
+
+
+        <div class="three-cols">
+          <div class="input-item">
+            <label for="age">Age</label>
+            <input id="age" name="age" type="number" min="10" placeholder="20" required>
+          </div>
+          <div class="input-item">
+            <label for="height">Height (cm)</label>
+            <input id="height" name="height" type="number" min="150" max="250" placeholder="170" required>
+          </div>
+          <div class="input-item">
+            <label for="weight">Weight (kg)</label>
+            <input id="weight" name="weight" type="number" min="30" placeholder="65" required>
+          </div>
+        </div>
+
+        <div class="goals-section">
+          <label class="goals-title">Select Your Fitness Goals</label>
+          <div class="goals-options">
+            <label class="goal-chip"><input type="checkbox" name="goals" value="build_muscle"><span>Build Muscle</span>
+            </label>
+            <label class="goal-chip"><input type="checkbox" name="goals" value="lose_weight"><span>Lose
+                Weight</span></label>
+            <label class="goal-chip"><input type="checkbox" name="goals" value="endurance"><span>Cardio &
+                Endurance</span></label>
+            <label class="goal-chip"><input type="checkbox" name="goals" value="general_fitness"><span>General
+                Fitness</span></label>
+            <label class="goal-chip"><input type="checkbox" name="goals"
+                value="flexibility"><span>Flexibility</span></label>
+          </div>
+        </div>
+
+        <label class="terms-check">
+          <input type="checkbox" required>
+          <span>I agree to the Terms & Conditions and Privacy Policy</span>
+        </label>
+
+
+        <input class="gold-submit" type="submit" value="Enter Gym">
+      </form>
+
+    </main>
+    <footer class="footer">
+      <p>&copy; 2026 Gym Project. All rights reserved.</p>
+    </footer>
+  </section>
+
+</body>
+
+</html>
